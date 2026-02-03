@@ -1,0 +1,42 @@
+[
+    {
+        "TrainId": "bacs",
+        "trainNo": 12345,
+        "seat": [
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0]
+        ],
+        "stationTime": {
+            "bangalore": "13:50:00",
+            "jaipur": "13:50:00",
+            "delhi": "13:50:00"
+        },
+        "stations": [
+            "bangalore",
+            "jaipur",
+            "delhi"
+        ]
+    },
+    {
+        "TrainId": "bacs",
+        "trainNo": 12345,
+        "seat": [
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0]
+        ],
+        "stationTime": {
+            "bangalore": "13:50:00",
+            "jaipur": "13:50:00",
+            "delhi": "13:50:00"
+        },
+        "stations": [
+            "bangalore",
+            "jaipur",
+            "delhi"
+        ]
+    }
+]

@@ -1,0 +1,12 @@
+[{"bookedtickets":[{"source":"Bangalore","destination":"Delhi","train":{"seats":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"stations":["Bangalore","Jaipur","Delhi"],"train_id":"bacs","train_no":"12345","station_times":{"Bangalore":"13:50:00","Jaipur":"13:50:00","Delhi":"13:50:00"}},"dateOfTrvavel":"2023-12-08T18:30:00Z","ticket_id":"your_ticket_id","user_id":"abcdefgh",
+
+"date_of_travel":"2023-12-08T18:30:00Z"}],"hasshedPassword":"$2a$10$MqonEcizso4Re9iFEMajHOIHCUd5O3Q.XZX779C50ZnC/Hb6mirwW","name":"Lovepreet Singh","password":"12345",
+
+"hasshedpassword":"$2a$10$MqonEcizso4Re9iFEMajHOIHCUd5O3Q.XZX779C50ZnC/Hb6mirwW","Bookedtickets":[{"source":"Bangalore","destination":"Delhi","train":{"seats":[[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],"stations":["Bangalore","Jaipur","Delhi"],"train_id":"bacs","train_no":"12345","station_times":{"Bangalore":"13:50:00","Jaipur":"13:50:00","Delhi":"13:50:00"}},"dateOfTrvavel":"2023-12-08T18:30:00Z","ticket_id":"your_ticket_id","user_id":"abcdefgh","date_of_travel":"2023-12-08T18:30:00Z"}],"userId":"abcdefgh"},
+
+{"bookedtickets":[],"hasshedPassword":"$2a$10$O/OWE.xh3gttMANiM4BIX.mo.4/myik1J739DZ25ecVENk8xhMCW2","name":"rahul","password":"hhbb11","hasshedpassword":"$2a$10$O/OWE.xh3gttMANiM4BIX.mo.4/myik1J739DZ25ecVENk8xhMCW2","Bookedtickets":[],"userId":"fe46da4d-c8d1-4229-97e6-600dce6941e8"},
+
+
+{"bookedtickets":[],"hasshedPassword":"$2a$10$L94mxS4V9RvQLA9/iSUIR./DQOvE6oyNN.xg0dWpWEJgq/xLPeC4G","name":"samriddhi","password":"samriddhi30","hasshedpassword":"$2a$10$L94mxS4V9RvQLA9/iSUIR./DQOvE6oyNN.xg0dWpWEJgq/xLPeC4G","Bookedtickets":[],"userId":"53175544-1bbb-4fec-b54c-4a13c6af6c2c"},
+
+{"bookedtickets":[],"hasshedPassword":"$2a$10$YFYURVfG2Uormgkp5yCxdedyxK6hEPFHxHXw4/LGfd9xPJI3PDa9i","name":"ARUSHH","password":"ARUSHISMADD","hasshedpassword":"$2a$10$YFYURVfG2Uormgkp5yCxdedyxK6hEPFHxHXw4/LGfd9xPJI3PDa9i","Bookedtickets":[],"userId":"d29137c2-9d1c-4f34-8a48-7b6fefd447c4"}]
